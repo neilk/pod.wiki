@@ -37,5 +37,11 @@ Soundly rejected: LLMs as accountability partners. Most agreed they only feel ac
 
 You have too many things to do and you get bogged down.
 
-- Obsidian
-- Bullet journaling - revise your TODOs every day
+Tools:
+- [Obsidian](https://obsidian.md/)
+- [Todoist](https://www.todoist.com/)
+
+Strategies:
+- Pomodoro - XX mins working followed by a Y-minute break. Generally, XX and Y are quite small (i.e., 20/5). It can help your brain put off distractions by knowing there will be space for them very soon.
+- Bullet journaling - revise your TODOs every day, make sure they are still relevant.
+- Physical TODO list - It might help to make your most important TODOs physical (maybe stickies or a whiteboard) in order to physically see/experience progress (or the lack thereof).
