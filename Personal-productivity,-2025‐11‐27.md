@@ -8,12 +8,12 @@ You work with a machine which has gateways to endless distractions.
 
 Strategies:
 - Pre-download all the docs you can; no need to go to the web
-- Note-taking and ideating on devices with less distractions (Remarkable tablet)
+- Note-taking and ideating on devices with less distractions (Remarkable tablet, pen & paper)
 - Separate devices (projects on desktop, personal communication on laptop)
 - Separate virtual machines on the same device with different capabilities
 - Use a less distracting window manager or operating system
     - Linux, in general offers far more choice these days
-    - [HerbstLuftWm](https://herbstluftwm.org/) was praised for stable layouts and vim shortcuts
+    - [HerbstLuftWm](https://herbstluftwm.org/) was praised for stable layouts and good shortcuts
 
 Counterpoint: while many attendees had a problem with distraction (diagnosed with ADHD, or have many traits of it), sometimes the problem can be overfocus (OCD or having many such traits). One attendee said biofeedback treatment had helped them find ways to pause their obsessive focus.
 
