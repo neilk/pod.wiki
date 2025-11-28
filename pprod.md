@@ -18,7 +18,7 @@ Strategies:
 Counterpoint: while many attendees had a problem with distraction (diagnosed with ADHD, or have many traits of it), sometimes the problem can be overfocus (OCD or having many such traits). One attendee said biofeedback treatment had helped them find ways to pause their obsessive focus.
 
 
-# Iteration
+## Iteration
 
 You lack motivation when you're doing things by yourself. This is especially hard for deep work projects.
 
